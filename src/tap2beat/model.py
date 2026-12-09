@@ -1,4 +1,5 @@
 """LSTM encoder-decoder with aligned tap conditioning and eight output classes."""
+
 import torch
 from torch import nn
 
@@ -9,9 +10,10 @@ class Tap2Beat(nn.Module):
     The decoder also sees the current tap because this task has known alignment.
     The encoder supplies global context; previous drum tokens supply local history.
     """
+
     def __init__(self, hidden_size: int = 128, embedding_size: int = 32):
         super().__init__()
-        self.config = {'hidden_size': hidden_size, 'embedding_size': embedding_size}
+        self.config = {"hidden_size": hidden_size, "embedding_size": embedding_size}
         self.tap_embedding = nn.Embedding(2, embedding_size)
         self.drum_embedding = nn.Embedding(9, embedding_size)
         self.encoder = nn.LSTM(embedding_size, hidden_size, batch_first=True)
@@ -32,7 +34,7 @@ class Tap2Beat(nn.Module):
     def generate(self, taps: torch.Tensor, temperature: float = 0.0) -> torch.Tensor:
         """Autoregressive generation: zero temperature is greedy, positive samples."""
         if temperature < 0:
-            raise ValueError('Temperature must be nonnegative')
+            raise ValueError("Temperature must be nonnegative")
         embedded = self.tap_embedding(taps)
         _, state = self.encoder(embedded)
         previous = torch.full((taps.shape[0],), 8, device=taps.device, dtype=torch.long)
