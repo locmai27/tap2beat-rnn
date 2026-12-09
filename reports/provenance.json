@@ -1,0 +1,9 @@
+{
+  "checkpoint_sha256": "edc302699ad07a7d469a64317f95b908c56157f3ea2accd4ea1de13f1722dda7",
+  "prepared_data_sha256": "3fe12a35e452b11ee6cf6ad44343ad9c08f5c266a04aadbe496491f9947bb605",
+  "split_file_overlap": {
+    "train/validation": 0,
+    "train/test": 0,
+    "validation/test": 0
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "epoch": 1,
+    "train_cross_entropy": 1.3541139964156117,
+    "validation": {
+      "token_accuracy": 0.517659023668639,
+      "kick_f1": 0.17227164243870688,
+      "snare_f1": 0.21545595054095826,
+      "hihat_f1": 0.702346461205387,
+      "macro_f1": 0.36335801806168405,
+      "cross_entropy": 1.0380188078569943,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 4.235214792017359
+  },
+  {
+    "epoch": 2,
+    "train_cross_entropy": 0.9889100507359593,
+    "validation": {
+      "token_accuracy": 0.5445636094674556,
+      "kick_f1": 0.41465256797583083,
+      "snare_f1": 0.31474918211559433,
+      "hihat_f1": 0.6904860509769963,
+      "macro_f1": 0.4732959336894738,
+      "cross_entropy": 0.9334902641100761,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 8.541678000008687
+  },
+  {
+    "epoch": 3,
+    "train_cross_entropy": 0.8978908281823036,
+    "validation": {
+      "token_accuracy": 0.5488782051282052,
+      "kick_f1": 0.36097481190709846,
+      "snare_f1": 0.37741306671697167,
+      "hihat_f1": 0.7031646027952785,
+      "macro_f1": 0.48051749380644954,
+      "cross_entropy": 0.8637572369396804,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 12.763678583025467
+  },
+  {
+    "epoch": 4,
+    "train_cross_entropy": 0.8519659874298856,
+    "validation": {
+      "token_accuracy": 0.538245808678501,
+      "kick_f1": 0.3724019378027817,
+      "snare_f1": 0.29894620077648365,
+      "hihat_f1": 0.7032526049000282,
+      "macro_f1": 0.45820024782643115,
+      "cross_entropy": 0.8343976413945005,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 17.00822329201037
+  },
+  {
+    "epoch": 5,
+    "train_cross_entropy": 0.8210961776886448,
+    "validation": {
+      "token_accuracy": 0.546844181459566,
+      "kick_f1": 0.35613499463652115,
+      "snare_f1": 0.36559814315287625,
+      "hihat_f1": 0.7100696913668042,
+      "macro_f1": 0.4772676097187339,
+      "cross_entropy": 0.804287265273476,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 21.21658333297819
+  },
+  {
+    "epoch": 6,
+    "train_cross_entropy": 0.7952627641201194,
+    "validation": {
+      "token_accuracy": 0.546073717948718,
+      "kick_f1": 0.39453694467889205,
+      "snare_f1": 0.38436033781670315,
+      "hihat_f1": 0.7127814217337352,
+      "macro_f1": 0.49722623474311006,
+      "cross_entropy": 0.7930281900560127,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 25.46868866699515
+  },
+  {
+    "epoch": 7,
+    "train_cross_entropy": 0.7711398322005242,
+    "validation": {
+      "token_accuracy": 0.5473372781065089,
+      "kick_f1": 0.3921969637379061,
+      "snare_f1": 0.37253784280195074,
+      "hihat_f1": 0.7091313392152643,
+      "macro_f1": 0.491288715251707,
+      "cross_entropy": 0.7713180782762035,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 29.699278832995333
+  },
+  {
+    "epoch": 8,
+    "train_cross_entropy": 0.7483997472366603,
+    "validation": {
+      "token_accuracy": 0.5498027613412229,
+      "kick_f1": 0.4513534860343218,
+      "snare_f1": 0.35907894736842105,
+      "hihat_f1": 0.7150921290872297,
+      "macro_f1": 0.5085081874966576,
+      "cross_entropy": 0.7644809068307369,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 33.9068857919774
+  },
+  {
+    "epoch": 9,
+    "train_cross_entropy": 0.7265492598449225,
+    "validation": {
+      "token_accuracy": 0.5438856015779092,
+      "kick_f1": 0.49178290291396215,
+      "snare_f1": 0.40321788258413166,
+      "hihat_f1": 0.6945803608112651,
+      "macro_f1": 0.5298603821031196,
+      "cross_entropy": 0.7465067154321915,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 38.56833729200298
+  },
+  {
+    "epoch": 10,
+    "train_cross_entropy": 0.7098512520170194,
+    "validation": {
+      "token_accuracy": 0.5509122287968442,
+      "kick_f1": 0.4840620592383639,
+      "snare_f1": 0.533713843474896,
+      "hihat_f1": 0.6600471639568077,
+      "macro_f1": 0.5592743555566893,
+      "cross_entropy": 0.7417728040345322,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 42.86289566697087
+  },
+  {
+    "epoch": 11,
+    "train_cross_entropy": 0.6963633969052212,
+    "validation": {
+      "token_accuracy": 0.5472448224852071,
+      "kick_f1": 0.5175105063037823,
+      "snare_f1": 0.40078778926637126,
+      "hihat_f1": 0.7161994101552784,
+      "macro_f1": 0.544832568575144,
+      "cross_entropy": 0.7290980472602318,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 47.27425358298933
+  },
+  {
+    "epoch": 12,
+    "train_cross_entropy": 0.6814847241374354,
+    "validation": {
+      "token_accuracy": 0.5542098126232742,
+      "kick_f1": 0.5387092445994901,
+      "snare_f1": 0.4309849029475198,
+      "hihat_f1": 0.7042655067802186,
+      "macro_f1": 0.5579865514424095,
+      "cross_entropy": 0.7279347827918901,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 51.65631587500684
+  },
+  {
+    "epoch": 13,
+    "train_cross_entropy": 0.6697808334608238,
+    "validation": {
+      "token_accuracy": 0.5473680966469427,
+      "kick_f1": 0.4531744834866536,
+      "snare_f1": 0.37927500960676314,
+      "hihat_f1": 0.7148852135275241,
+      "macro_f1": 0.5157782355403137,
+      "cross_entropy": 0.7256481012649084,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 55.95918570802314
+  },
+  {
+    "epoch": 14,
+    "train_cross_entropy": 0.6585756929782601,
+    "validation": {
+      "token_accuracy": 0.550573224852071,
+      "kick_f1": 0.5446780977030088,
+      "snare_f1": 0.43145209402219303,
+      "hihat_f1": 0.693579076968996,
+      "macro_f1": 0.5565697562313993,
+      "cross_entropy": 0.7180262608876125,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 60.24605779198464
+  },
+  {
+    "epoch": 15,
+    "train_cross_entropy": 0.6471934650019897,
+    "validation": {
+      "token_accuracy": 0.550573224852071,
+      "kick_f1": 0.5148188803512623,
+      "snare_f1": 0.4151725820221978,
+      "hihat_f1": 0.7120184626309249,
+      "macro_f1": 0.5473366416681283,
+      "cross_entropy": 0.7191196268597063,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 65.16905974998372
+  },
+  {
+    "epoch": 16,
+    "train_cross_entropy": 0.6361070040069372,
+    "validation": {
+      "token_accuracy": 0.5510355029585798,
+      "kick_f1": 0.5372798304860283,
+      "snare_f1": 0.394375,
+      "hihat_f1": 0.7026109566285075,
+      "macro_f1": 0.544755262371512,
+      "cross_entropy": 0.7115818151590622,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 69.35614704200998
+  },
+  {
+    "epoch": 17,
+    "train_cross_entropy": 0.627197181686717,
+    "validation": {
+      "token_accuracy": 0.551405325443787,
+      "kick_f1": 0.5396616417615694,
+      "snare_f1": 0.41668215901344735,
+      "hihat_f1": 0.7055756698044895,
+      "macro_f1": 0.5539731568598354,
+      "cross_entropy": 0.7093984389446191,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 73.62598529201932
+  },
+  {
+    "epoch": 18,
+    "train_cross_entropy": 0.6187234600005616,
+    "validation": {
+      "token_accuracy": 0.5475221893491125,
+      "kick_f1": 0.4986680873734683,
+      "snare_f1": 0.4175702995772836,
+      "hihat_f1": 0.7084727468969239,
+      "macro_f1": 0.5415703779492252,
+      "cross_entropy": 0.7045238878599991,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 78.10038945800625
+  },
+  {
+    "epoch": 19,
+    "train_cross_entropy": 0.6104671206493567,
+    "validation": {
+      "token_accuracy": 0.5499876725838264,
+      "kick_f1": 0.5204525674499565,
+      "snare_f1": 0.4280358006773101,
+      "hihat_f1": 0.7080439814814815,
+      "macro_f1": 0.5521774498695827,
+      "cross_entropy": 0.6997262025490786,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 82.82493170798989
+  },
+  {
+    "epoch": 20,
+    "train_cross_entropy": 0.6011646814103487,
+    "validation": {
+      "token_accuracy": 0.5525764299802761,
+      "kick_f1": 0.5014144271570015,
+      "snare_f1": 0.4091361712720936,
+      "hihat_f1": 0.7063671217170089,
+      "macro_f1": 0.5389725733820346,
+      "cross_entropy": 0.7055476863943848,
+      "tap_agreement": 1.0
+    },
+    "elapsed_seconds": 87.74993720802013
+  }
+]

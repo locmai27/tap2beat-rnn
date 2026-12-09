@@ -1,0 +1,15 @@
+{
+  "epochs": 20,
+  "seed": 42,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "device": "cpu",
+  "teacher_forcing": 1.0,
+  "model": {
+    "hidden_size": 128,
+    "embedding_size": 32
+  },
+  "torch": "2.15.0",
+  "python": "3.12.7",
+  "git_commit": "5941030e3e929d366bc97fcae1e1821b4f6218a0"
+}

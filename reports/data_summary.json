@@ -1,0 +1,15 @@
+{
+  "sha256": "651cbc524ffb891be1a3e46d89dc82a1cecb09a57c748c7b45b844c4841dcc1e",
+  "clips": {
+    "train": 8169,
+    "validation": 1014,
+    "test": 1019
+  },
+  "files": {
+    "train": 389,
+    "validation": 54,
+    "test": 79
+  },
+  "steps": 32,
+  "representation": "kick=1, snare=2, hi-hat=4; bitwise OR"
+}
