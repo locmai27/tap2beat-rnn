@@ -85,3 +85,51 @@ def test_metrics_and_baseline():
 def test_invalid_tempo(tmp_path):
     with pytest.raises(ValueError):
         export_midi([1] * 32, tmp_path / "bad.mid", bpm=0)
+
+
+def test_training_and_cli_end_to_end(tmp_path):
+    import json
+    import subprocess
+    import sys
+
+    from tap2beat.train import train
+
+    y = np.tile(np.array([1, 0, 2, 0] * 8, dtype=np.int64), (8, 1))
+    payload = {}
+    for split in ("train", "validation", "test"):
+        payload[f"{split}_x"] = (y > 0).astype(np.int64)
+        payload[f"{split}_y"] = y
+    data_path = tmp_path / "fixture.npz"
+    np.savez(data_path, **payload)
+    result = train(data_path, tmp_path / "run", epochs=1, hidden_size=16)
+    assert np.isfinite(result["test"]["cross_entropy"])
+    assert result["best_epoch"] == 1
+    output = tmp_path / "generated.mid"
+    process = subprocess.run(
+        [
+            sys.executable,
+            "-m",
+            "tap2beat.cli",
+            "generate",
+            "--checkpoint",
+            str(tmp_path / "run/best.pt"),
+            "--taps",
+            "10" * 16,
+            "--output",
+            str(output),
+        ],
+        check=True,
+        capture_output=True,
+        text=True,
+    )
+    assert len(json.loads(process.stdout)["tokens"]) == 32
+    assert output.exists() and output.with_suffix(".wav").exists()
+    invalid = subprocess.run(
+        [sys.executable, "-m", "tap2beat.cli", "generate", "--taps", "invalid"],
+        capture_output=True,
+        text=True,
+    )
+    assert invalid.returncode != 0
+    assert "exactly 32 binary digits" in invalid.stderr
+    with pytest.raises(FileExistsError):
+        train(data_path, tmp_path / "run", epochs=1)
